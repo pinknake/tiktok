@@ -1,0 +1,8 @@
+{
+  "name": "VibeStream - Short Video Social",
+  "description": "A high-performance TikTok/Reels clone featuring an intelligent feed algorithm, virtual wallet system, and AI-powered moderation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
